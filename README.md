@@ -2,11 +2,11 @@
 
 ## Overview & Origin
 
-This repository contains a comprehensive **79-page Pre-IFC Engineering Package** for a 1 MW NVIDIA GB200 NVL72 liquid cooling pilot project. The package was built by a non-traditional team—a sales professional turned AI red-teamer—working with Claude AI to force quantitative analysis from a data center marketing pitch deck.
+This repository contains a comprehensive **79-page Pre-IFC Engineering Package** for a 1 MW NVIDIA GB200 NVL72 liquid cooling pilot project. The package applies AI-assisted quantitative analysis to a 1 MW-class GB200 NVL72 liquid-cooling pilot concept.
 
-**Project Genesis:** Faced with a slick marketing presentation lacking engineering rigor, this package applies structured questioning, thermal modeling, and independent auditing to expose assumptions, risks, and gaps. The result is a brutally honest engineering document that asks "what if the marketing deck actually had to work?"
+**Project objective:** Translate high-level cooling and performance claims into explicit thermal calculations, operating assumptions, risk analysis, and reviewable engineering requirements.
 
-**Philosophy:** This is an exercise in AI-assisted engineering rigor—not a replacement for professional engineering. Every calculation, every thermal model, and every risk assessment herein should be treated as a starting point for professional engineers to validate, challenge, and improve.
+**Engineering status:** The package is a pre-IFC feasibility study. Its calculations, models, and risk assessments are organized for review, verification, and development by the project's Engineer of Record.
 
 ---
 
@@ -87,28 +87,22 @@ This engineering package covers:
 
 ## Critical Disclaimer
 
-### **⚠️ PRE-IFC / NOT FOR CONSTRUCTION**
+### **Pre-IFC design status**
 
-**This is NOT stamped professional engineering.** This package:
-
-- ✗ Is **not** prepared by a licensed Professional Engineer (PE)
-- ✗ Does **not** carry PE seal or stamp
-- ✗ Is **not** approved for permit or construction without independent review
-- ✓ Is a **pre-design research artifact** and feasibility study
-- ✓ Requires an **Engineer of Record (EoR)** to validate, modify, and stamp for actual deployment
+This package is a pre-design feasibility study. The project moves to construction documentation through Engineer of Record review, confirmation of OEM operating limits, site-specific studies, vendor validation, and permit-ready calculations.
 
 ### **What You Must Do Before Construction**
 
 1. **Engage a Licensed PE** specializing in data center mechanical/electrical systems
 2. **Obtain OEM Validation** on all critical parameters (coolant limits, cooler compatibility, chiller specs)
 3. **Conduct Site-Specific Studies** (power quality, water chemistry, building loads)
-4. **Perform Independent Calculations** — do not rely solely on this package
+4. **Perform Independent Calculations** — reconcile the package calculations with the Engineer of Record's design basis
 5. **Secure Building/Mechanical Permits** with signed engineering drawings and calculations
 6. **Include Professional Liability Insurance** in the design contract
 
 ### **Liability Statement**
 
-Users of this package assume all liability for design decisions, cost overruns, performance shortfalls, or equipment failures arising from reliance on these calculations or assumptions. This package is provided "as-is" for educational and preliminary planning purposes only.
+Users of this package assume all liability for design decisions, cost overruns, performance shortfalls, or equipment failures arising from reliance on these calculations or assumptions. The package is intended for feasibility planning, engineering review, and development of a verified design basis.
 
 ---
 
@@ -145,7 +139,7 @@ Review the **Thermal Calcs** section and **Vendor Checklists**. Use the RFQ temp
 The **FMEA** section identifies 40+ failure modes. Use it to build a risk mitigation and testing plan. Prioritize vendors, redundancy, and operational procedures accordingly.
 
 ### **For Professional Engineering**
-Share this package with your licensed PE as a **starting point**, not an ending point. Ask them:
+Share this package with the project's licensed PE for technical review and design development. Ask them:
 - Which assumptions do they challenge?
 - What additional analysis is required?
 - Where does your design differ from industry best practice?
@@ -197,7 +191,7 @@ This package was built using Claude AI to structure questions and validate calcu
 - For public or commercial projects: cite this repo and clearly state it is pre-design research, not professional engineering
 - For derivative engineering work: adapt it, improve it, and share improvements back to the repository
 
-**Do not** cite this package as professional engineering or as a substitute for a PE-stamped design.
+Cite this repository as an AI-assisted pre-IFC feasibility and engineering review package.
 
 ---
 
@@ -225,7 +219,7 @@ We welcome:
 
 ## Contact & Questions
 
-This package was created as an **exercise in AI-assisted engineering rigor** and a **proof-of-concept for transparent, assumption-driven design.**
+This package documents an AI-assisted, assumption-driven engineering analysis with traceable calculations, source references, risk assessment, and review milestones.
 
 For questions, collaboration, or to join the professional review:
 - Open a GitHub issue with your question
@@ -242,4 +236,4 @@ For questions, collaboration, or to join the professional review:
 
 ---
 
-**Status:** Pre-IFC Research & Feasibility Analysis | **Last Updated:** November 2026 | **Professional Engineering Review Required Before Deployment**
+**Status:** Pre-IFC Feasibility and Engineering Review | **Last Updated:** November 2026 | **Next Milestone:** OEM, site, vendor, and Engineer of Record verification
