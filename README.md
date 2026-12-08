@@ -237,3 +237,13 @@ For questions, collaboration, or to join the professional review:
 ---
 
 **Status:** Pre-IFC Feasibility and Engineering Review | **Last Updated:** November 2026 | **Next Milestone:** OEM, site, vendor, and Engineer of Record verification
+
+## Integration with the AI Reliability & Operations Framework
+
+**System role:** Data-center engineering reference.
+
+Provides the GB200 NVL72 liquid-cooling engineering package, thermal analysis, annual weather modelling, FMEA, vendor checklists, and decision records.
+
+**Connection contract:** A versioned document adapter indexes approved package content with page, revision, assumption, and source metadata.
+
+The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
